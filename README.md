@@ -31,7 +31,7 @@ A backend service built with NestJS, PostgreSQL, and TypeORM for managing users,
 
 ### 1. Clone repository
 
-git clone <your-repo-url>
+git clone https://github.com/mel-ak/ellatech-assignment.git
 
 cd ellatech-assignment
 
@@ -45,9 +45,9 @@ docker compose up --build -d
 
 ### 3. Run migrations
 
-docker exec -it ellatech-api sh
+docker-compose exec api npm run migration:run
 
-npm run migration:run
+docker-compose exec api npm run migration:show
 
 ---
 
@@ -164,4 +164,3 @@ Due to the time-box:
 - Add unit and integration tests
 - Add Swagger API documentation
 - Add pagination and filtering
-- Add optimistic locking for concurrent stock updates
